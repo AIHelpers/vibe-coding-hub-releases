@@ -5,7 +5,7 @@ Note: The main codebase is closed-source. This repository hosts official compile
 
 # Download
 
-Grab the newest build on the [Releases page](https://github.com/Eisenmann/vibe-coding-hub-releases/releases).
+Grab the newest build on the [Releases page](https://github.com/AIHelpers/vibe-coding-hub-releases/releases).
 
 # Overview
 
@@ -17,4 +17,4 @@ Learn more on the project page.
 
 # Feedback & Bugs
 
-Found a bug or have an idea? Open an issue in the [Issues tab](https://github.com/Eisenmann/vibe-coding-hub-releases/issues).
+Found a bug or have an idea? Open an issue in the [Issues tab](https://github.com/AIHelpers/vibe-coding-hub-releases/issues).
